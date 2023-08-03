@@ -18,7 +18,6 @@ Goals
   - Publishing the schedule and reference materials
   - Making slides and videos available after the conference?
 
-
 Questions
 ------------------------------------------------------------------------------
 
@@ -135,8 +134,8 @@ Communication examples
 | Call for keynote suggestions  |                          | [2022/04/28][ACNA22-CFKN]                     |                                                                                                            |             |
 | Call for Presentations closes |                          | 2022/05/23                                    | 2023/07/13                                                                                                 | 2023/06/06  |
 | Track allotments finalized    |                          | [2022/06/01][ACNA22-TrackNum]                 |                                                                                                            |             |
-| Track schedules due           |                          | 2022/06/10 [2022/05/31][ACNA22-TrackReminder] |                                                                                                            |             |
-| Speaker notifications sent    |                          | [2022/06/23][ACNA22-CFPAccepted]              |                                                                                                            |             |
+| Track schedules due           |                          | 2022/06/10 [2022/05/31][ACNA22-TrackReminder] | 2023/07/27 [2023/07/05][CoCNA23-TrackReminder]                                                             |             |
+| Speaker notifications sent    |                          | [2022/06/23][ACNA22-CFPAccepted]              | [2023/07/28][CoCNA23-CFP-Accepted]                                                                         |             |
 | First day of the conference   |                          | 2022/10/03                                    | 2023/10/07                                                                                                 | 2023/08/18  |
 
 [ACNA21-CFT]: https://lists.apache.org/thread/xxk630donrwqjgno5l1y78v3wml50lod "Call for Tracks ACNA 2021 (Email)"
@@ -149,11 +148,13 @@ Communication examples
 [ACNA22-TrackNum]: https://lists.apache.org/thread/znz2j5mgvlwlxvn7hngh2w1735z65lb6 "Track allotments (Email)"
 [ACNA22-TrackReminder]: https://lists.apache.org/thread/w07pcmjmc49b5p1lctfzg6qq37bxddjg "Reminder: Track Schedules Deadline (Email)"
 [CoCAsia23CFP-Twitter]: https://twitter.com/TheASF/status/1663344745983234048 "Call for Presentations (Twitter)"
+[CoCNA23-CFP-Accepted]: https://lists.apache.org/thread/sn74nomzfvmot317z6dljb05bnko8w30 "Speaker notifications example"
 [CoCNA23-CFP-News]: https://news.apache.org/foundation/entry/announcing-our-annual-event-community-over-code "Call for Presentations (News)"
 [CoCNA23-CFP-Site]: https://communityovercode.org/call-for-presentations/ "Call for Presentations (Site)"
 [CoCNA23-CFP-Twitter]: https://news.apache.org/foundation/entry/announcing-our-annual-event-community-over-code "Call for Presentations (Twitter)"
 [CoCNA23-CFP]: https://lists.apache.org/thread/c86dog0pzb2pphrt0kshjnnzmd0mqpfk "Call for Presentations CoC NA 2023 (Email)"
 [CoCNA23-CFT]: https://lists.apache.org/thread/w1kmo97osfyts73mf3kbqobtc2zhc15h "Call for Tracks CoC NA 2023 (Email)"
+[CoCNA23-TrackReminder]: https://lists.apache.org/thread/2jzn0f2dp6wmhkcjow6m4svt1jhf5yc9 "[NA] Track chairs - What's next?"
 
 ApacheCon 2022 Tracks
 ------------------------------------------------------------------------------
@@ -186,7 +187,7 @@ Goals:
 * Testing community interest in different subjects, merging/splitting as necessary.
 * Estimating the number of sessions per-track and tentatively blocking out rooms and dates to help guide the CfP.
 
-Questions: 
+Questions:
 
 * What exactly is a track lead volunteering for?
   - Publicity for the CfP?  Competing for audience at the event?
@@ -194,14 +195,14 @@ Questions:
   - Are there hidden responsibility or benefits? (Free registration, speakers dinner?)
   - If we merge tracks, how do we make sure everybody feels valued?
 
-Audience: 
+Audience:
 
 * [planners@apachecon.com] (Most previous track leads are subscribed)
 * Announce on apachecon slack (#general channel), and on the-asf slack #communityovercode and #comm-over-code-eu
 
 Call for Tracks Draft
 ------------------------------------------------------------------------------
- 
+
 It's back *and* it's new!
 We're excited to announce that the first edition of Community over Code Europe (formerly known as ApacheCon EU) will be held at the Radisson Blu Carlton Hotel in Bratislava, Slovenia from June 03-05, 2024!
 This eagerly anticipated event will be our first live EU conference since 2019.
@@ -218,7 +219,7 @@ To kickstart this process, we are issuing a general Call for Tracks. If you have
 * Short description of the track
 * Track captain name(s)
 * Expected number of sessions for your track
-* Optional: ASF Project which might be interested in contributing presentations for your track
+* Optional: ASF Projects that might be interested in contributing presentations for your track
 
 Track leads are responsible for promoting the CFP for their tracks, selecting presentations and working as part of the program committee to coordinate the schedule.
 Given the constraints, it's likely that we will need to merge tracks and adjust the number of sessions per track.
@@ -237,7 +238,7 @@ This addition will provide an excellent platform for showcasing high-level proje
 We believe this will foster lively discussions and facilitate networking opportunities among participants.
 
 Call for Presentations
-============================================================================== 
+==============================================================================
 
 Goals:
 
@@ -246,8 +247,8 @@ Goals:
 
 Call for Presentations Draft
 ------------------------------------------------------------------------------
- 
-Yo send us talks thx 
+
+Yo send us talks thx
 
 Resources
 ==============================================================================
@@ -265,4 +266,4 @@ Resources
 
 [ProgramCommitteeAdvice]: https://theory.stanford.edu/~aiken/publications/trs/ProgramChair.pdf "Advice for Program Chairs (PDF)"
 [ProgramCommitteeRole]: https://www.wisdom.weizmann.ac.il/~oded/on-pc.html "The role of program committees"
-[ProgramCommitteeMeeting]: https://homes.cs.washington.edu/~mernst/advice/pc-meeting.html "Running a program committee meeting" 
+[ProgramCommitteeMeeting]: https://homes.cs.washington.edu/~mernst/advice/pc-meeting.html "Running a program committee meeting"
