@@ -1,0 +1,52 @@
+The purpose of this document is to have the information needed for the event website.
+​
+## Code and hosting
+​
+* Repo: https://github.com/apache/apachecon-eu 
+* Base url:
+* Hosted at:
+* How/who manages hosting:
+* How/who manages DNS:
+​
+## Basic information
+​
+* Short description (1 sentence, for metadata in social media previews):
+* Tagline (optional)
+* About (1-2 paragraphs):
+​
+## Design guidelines
+​
+* Typography
+* Color palette
+* Logo
+* Photographs that we can use
+​
+## Pages
+### Main (upper menu)
+​
+* Home/landing page with "hero" section with event info
+* Call to action #1: CFP
+* Call to action #2: Prospectus
+* About
+* FAQ
+​
+### Additional pages (footer menu)
+​
+* Code of conduct
+* Privacy policy
+* Team
+​
+## Other info
+​
+* Do we need to have a disclaimer legend related to ASF?
+Collapse
+
+
+
+
+
+
+
+
+
+
