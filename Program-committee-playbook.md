@@ -219,7 +219,7 @@ As we plan the schedule of sessions, we are seeking input on what tracks to host
 Please note: this event is smaller in both time and space than Community over Code NA, and we'll need to be judicious in selecting a program with something for everyone.
 There will be approximately 90 slots available for presentations.
 
-To kickstart this process, we are issuing a general Call for Tracks. If you have a compelling proposal for a track at Community over Code EU 2024, please respond to this email to planners@apachecon.com[1] with the following information:
+To kickstart this process, we are issuing a general Call for Tracks. If you have a compelling proposal for a track at Community over Code EU 2024, please respond to this email with the following information:
 
 * To: planners@apachecon.com
 * Subject: [EU Tracks] - {name of track}
@@ -238,7 +238,7 @@ Track selection will be based on:
 * Track lead experience and expertise
 * Relevance to new technologies and approaches
 
-Please have this information to planners@apachecon.com by 1970/01/18 at 23h59 UTC, so we can begin the selection!
+Please have this information to planners@apachecon.com[1] by 2023/09/05 at 23h59 UTC, so we can begin the selection!
 
 Additionally, we are thrilled to introduce a new feature this year: a poster session.
 This addition will provide an excellent platform for showcasing high-level projects and incubator initiatives in a visually engaging manner.
