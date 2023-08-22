@@ -107,19 +107,20 @@ Estimation
 
 (Estimated dates are based on ACNA 2022)
 
-|       | What                          | ACNA 22    | CoC EU 24      | Notes                                                  |
-|-------|-------------------------------|------------|----------------|--------------------------------------------------------|
-| T-216 | Call for Tracks               | 2022/03/01 | **2023/10/31** | Earlier: Keep in mind track lead fatigue fromCoC NA 23 |
-| T-202 | Call for Tracks closes        | 2022/03/15 | **2023/11/14** |                                                        |
-| T-195 | Announce tracks               | 2022/03/22 | **2023/11/21** |                                                        |
-| T-192 | Call for Reviewers            | 2022/03/25 | **2023/11/24** |                                                        |
-| T-187 | Call for Presentations        | 2022/03/30 | **2023/11/29** |                                                        |
-| T-158 | Call for keynote suggestions  | 2022/04/28 | **2023/12/28** |                                                        |
-| T-133 | Call for Presentations closes | 2022/05/23 | **2024/01/22** |                                                        |
-| T-124 | Track allotments finalized    | 2022/06/01 | **2024/01/31** |                                                        |
-| T-115 | Track schedules due           | 2022/06/10 | **2024/02/09** |                                                        |
-| T-102 | Speaker notifications sent    | 2022/06/23 | **2024/02/22** |                                                        |
-| T     | First day of the conference   | 2022/10/03 | **2024/06/03** |                                                        |
+| What                          | ACNA 22          | CoC EU 24            | Notes                 |
+|-------------------------------|------------------|----------------------|-----------------------|
+| Call for Tracks               | T-216 2022/03/01 | T-286 **2023/08/22** | Just after CoC Asia   |
+| Call for Tracks closes        | T-202 2022/03/15 | T-272 **2023/09/05** |                       |
+| Announce tracks               | T-195 2022/03/22 | T-265 **2023/09/12** |                       |
+| Call for Reviewers            | T-192 2022/03/25 | T-XX **2023/**       |                       |
+| Call for Presentations        | T-187 2022/03/30 | T-240 **2023/10/07** | CoC NA                |
+| Call for keynote suggestions  | T-158 2022/04/28 | T-158 **2023/12/28** |                       |
+| Call for Presentations closes | T-133 2022/05/23 | T-133 **2024/01/22** |                       |
+| Track allotments finalized    | T-124 2022/06/01 | T-124 **2024/01/31** |                       |
+| Track schedules due           | T-115 2022/06/10 | T-115 **2024/02/09** |                       |
+| Speaker notifications sent    | T-102 2022/06/23 | T-102 **2024/02/22** |                       |
+| Schedule announced to public  |                  |                      |                       |
+| First day of the conference   | T 2022/10/03     | T **2024/06/03**     |                       |
 
 Communication examples
 ------------------------------------------------------------------------------
@@ -128,14 +129,16 @@ Communication examples
 |-------------------------------|--------------------------|-----------------------------------------------|------------------------------------------------------------------------------------------------------------|-------------|
 | Call for Tracks               | [2022/03/01][ACNA21-CFT] | [2022/03/01][ACNA22-CFT]                      | [2023/02/08][CoCNA23-CFT]                                                                                  |             |
 | Call for Tracks closes        |                          | 2022/03/15                                    | 2023/03/01                                                                                                 |             |
-| Announce tracks               |                          | [2022/03/22][ACNA22-TrackAnnounce]            |                                                                                                            |             |
+| Announce tracks               |                          | [2022/03/22][ACNA22-TrackAnnounce]            | [2023/03/06][CoCNA23-TrackAnnounce]                                                                        |             |
 | Call for Reviewers            |                          | [2022/03/25][ACNA22-CFR]                      |                                                                                                            |             |
 | Call for Presentations        |                          | [2022/03/30][ACNA22-CFP]                      | [2023/03/08][CoCNA23-CFP] [News][CoCNA23-CFP-News] [Site][CoCNA23-CFP-Site] [Twitter][CoCNA23-CFP-Twitter] | 2023/05/30  |
 | Call for keynote suggestions  |                          | [2022/04/28][ACNA22-CFKN]                     |                                                                                                            |             |
 | Call for Presentations closes |                          | 2022/05/23                                    | 2023/07/13                                                                                                 | 2023/06/06  |
 | Track allotments finalized    |                          | [2022/06/01][ACNA22-TrackNum]                 |                                                                                                            |             |
 | Track schedules due           |                          | 2022/06/10 [2022/05/31][ACNA22-TrackReminder] | 2023/07/27 [2023/07/05][CoCNA23-TrackReminder]                                                             |             |
+| Draft schedule available      |                          |                                               | [2023/08/01][CoCNA23-DraftSchedule]                                                                        |             |
 | Speaker notifications sent    |                          | [2022/06/23][ACNA22-CFPAccepted]              | [2023/07/28][CoCNA23-CFP-Accepted]                                                                         |             |
+| Schedule announced to public  |                          |                                               | 2023/08/07[CoCNA23-Schedule]                                                                               |             |
 | First day of the conference   |                          | 2022/10/03                                    | 2023/10/07                                                                                                 | 2023/08/18  |
 
 [ACNA21-CFT]: https://lists.apache.org/thread/xxk630donrwqjgno5l1y78v3wml50lod "Call for Tracks ACNA 2021 (Email)"
@@ -154,7 +157,10 @@ Communication examples
 [CoCNA23-CFP-Twitter]: https://news.apache.org/foundation/entry/announcing-our-annual-event-community-over-code "Call for Presentations (Twitter)"
 [CoCNA23-CFP]: https://lists.apache.org/thread/c86dog0pzb2pphrt0kshjnnzmd0mqpfk "Call for Presentations CoC NA 2023 (Email)"
 [CoCNA23-CFT]: https://lists.apache.org/thread/w1kmo97osfyts73mf3kbqobtc2zhc15h "Call for Tracks CoC NA 2023 (Email)"
-[CoCNA23-TrackReminder]: https://lists.apache.org/thread/2jzn0f2dp6wmhkcjow6m4svt1jhf5yc9 "[NA] Track chairs - What's next?"
+[CoCNA23-TrackAnnounce]: https://lists.apache.org/thread/1y1yxm3vtbqj5x0zdg8tx7vr2nl3v3rz "[NA] Track chairs - more info requested (Email)"
+[CoCNA23-TrackReminder]: https://lists.apache.org/thread/2jzn0f2dp6wmhkcjow6m4svt1jhf5yc9 "[NA] Track chairs - What's next? (Email)"
+[CoCNA23-DraftSchedule]: https://lists.apache.org/thread/2ljwqoot1tjr8wt8h21tz71vs4wyjgod "Track Chairs: DRAFT Schedule for your review (Email)"
+[CoCNA23-Schedule]: https://lists.apache.org/thread/9jxst6kbs31bd833os7c23b4p1pvvf5f "[Announce] Breakout Schedule for Community Over Code NA Available"
 
 ApacheCon 2022 Tracks
 ------------------------------------------------------------------------------
@@ -213,11 +219,12 @@ As we plan the schedule of sessions, we are seeking input on what tracks to host
 Please note: this event is smaller in both time and space than Community over Code NA, and we'll need to be judicious in selecting a program with something for everyone.
 There will be approximately 90 slots available for presentations.
 
-To kickstart this process, we are issuing a general Call for Tracks. If you have a compelling proposal for a track at Community over Code EU 2024, please respond to this email with the following information:
+To kickstart this process, we are issuing a general Call for Tracks. If you have a compelling proposal for a track at Community over Code EU 2024, please respond to this email to planners@apachecon.com[1] with the following information:
 
-* Name of track
+* To: planners@apachecon.com
+* Subject: [EU Tracks] - {name of track}
 * Short description of the track
-* Track captain name(s)
+* Track lead name(s)
 * Expected number of sessions for your track
 * Optional: ASF Projects that might be interested in contributing presentations for your track
 
@@ -236,6 +243,8 @@ Please have this information to planners@apachecon.com by 1970/01/18 at 23h59 UT
 Additionally, we are thrilled to introduce a new feature this year: a poster session.
 This addition will provide an excellent platform for showcasing high-level projects and incubator initiatives in a visually engaging manner.
 We believe this will foster lively discussions and facilitate networking opportunities among participants.
+
+\[1]: https://events.apache.org/involved/mailing-lists.html "Apache Conferences and Events Mailing Lists" 
 
 Call for Presentations
 ==============================================================================
