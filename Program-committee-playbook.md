@@ -43,30 +43,34 @@ A conference should be a rewarding experience for everyone: the audience (of cou
 Structure and schedule
 ==============================================================================
 
-ACNA 2022 Structure
+ACNA 2022 / CoC NA 2023 Structure
 ------------------------------------------------------------------------------
 
-* 9 rooms, 7 keynotes, 160 talks (normally 5-7 talks simultaneously)
-* Lightning talks had the exclusive last slot on the second last day.
-* Last day: 1 keynote and later start.
+* ACNA 2022
+  - 9 rooms, 7 keynotes, 160 talks (normally 5-7 talks simultaneously)
+  - Lightning talks had the exclusive last slot on the second last day.
+  - Last day: 1 keynote and later start.
 
-| Start | Duration | Note       |
-|-------|----------|------------|
-| 09h00 | 15m +5   | Welcome    |
-| 09h20 | 30m +5   | All 1      |
-| 09h55 | 30m      | All 2      |
-| 10h25 | 55m      | **Coffee** |
-| 11h20 | 40m +10  | Talk 1     |
-| 12h10 | 40m      | Talk 2     |
-| 12h50 | 90m      | **Lunch**  |
-| 14h20 | 40m +10  | Talk 3     |
-| 15h10 | 40m +10  | Talk 4     |
-| 15h40 | 30m      | **Coffee** |
-| 16h10 | 40m +10  | Talk 5     |
-| 17h00 | 40m +10  | Talk 6     |
-| 17h50 | 40m      | Talk 7     |
+* CoC NA 2023
+  - 10 rooms, XX keynotes, 149 talks (normally 7 talks simultaneously)
 
-CoC EU 2023 [Suggested structure][CoCEU24Tracker] Radisson Blu Carleton
+| Start | Duration | Note         |
+|-------|----------|--------------|
+| 09h00 | 15m +5   | Welcome      |
+| 09h20 | 30m +5   | All 1        |
+| 09h55 | 30m      | All 2        |
+| 10h25 | 55m      | **Coffee**   |
+| 11h20 | 40m +10  | Talk 1       |
+| 12h10 | 40m      | Talk 2       |
+| 12h50 | 90m      | **Lunch**    |
+| 14h20 | 40m +10  | Talk 3       |
+| 15h10 | 40m +10  | Talk 4       |
+| 15h40 | 30m      | **Coffee**   |
+| 16h10 | 40m +10  | Talk 5       |
+| 17h00 | 40m +10  | Talk 6       |
+| 17h50 | 40m      | Talk 7 / BOF |
+
+CoC EU 2024 [Suggested structure][CoCEU24Tracker] Radisson Blu Carleton
 ------------------------------------------------------------------------------
 
 * Harmony Hall (380), breaks out into:
@@ -107,20 +111,20 @@ Estimation
 
 (Estimated dates are based on ACNA 2022)
 
-| What                          | ACNA 22          | CoC EU 24            | Notes                 |
-|-------------------------------|------------------|----------------------|-----------------------|
-| Call for Tracks               | T-216 2022/03/01 | T-286 **2023/08/22** | Just after CoC Asia   |
-| Call for Tracks closes        | T-202 2022/03/15 | T-272 **2023/09/05** |                       |
-| Announce tracks               | T-195 2022/03/22 | T-265 **2023/09/12** |                       |
-| Call for Reviewers            | T-192 2022/03/25 | T-XX **2023/**       |                       |
-| Call for Presentations        | T-187 2022/03/30 | T-240 **2023/10/07** | CoC NA                |
-| Call for keynote suggestions  | T-158 2022/04/28 | T-158 **2023/12/28** |                       |
-| Call for Presentations closes | T-133 2022/05/23 | T-133 **2024/01/22** |                       |
-| Track allotments finalized    | T-124 2022/06/01 | T-124 **2024/01/31** |                       |
-| Track schedules due           | T-115 2022/06/10 | T-115 **2024/02/09** |                       |
-| Speaker notifications sent    | T-102 2022/06/23 | T-102 **2024/02/22** |                       |
-| Schedule announced to public  |                  |                      |                       |
-| First day of the conference   | T 2022/10/03     | T **2024/06/03**     |                       |
+| What                          | ACNA 22          | CoC EU 24                           | Notes               |
+|-------------------------------|------------------|-------------------------------------|---------------------|
+| Call for Tracks               | T-216 2022/03/01 | T-286 **[2023/08/22][CoCEU24-CFT]** | Just after CoC Asia |
+| Call for Tracks closes        | T-202 2022/03/15 | T-272 **2023/09/05**                |                     |
+| Announce tracks               | T-195 2022/03/22 | T-265 **2023/09/12**                |                     |
+| Call for Reviewers            | T-192 2022/03/25 | T-XX **2023/**                      |                     |
+| Call for Presentations        | T-187 2022/03/30 | T-240 **2023/10/07**                | CoC NA              |
+| Call for keynote suggestions  | T-158 2022/04/28 | T-158 **2023/12/28**                |                     |
+| Call for Presentations closes | T-133 2022/05/23 | T-133 **2024/01/22**                |                     |
+| Track allotments finalized    | T-124 2022/06/01 | T-124 **2024/01/31**                |                     |
+| Track schedules due           | T-115 2022/06/10 | T-115 **2024/02/09**                |                     |
+| Speaker notifications sent    | T-102 2022/06/23 | T-102 **2024/02/22**                |                     |
+| Schedule announced to public  |                  |                                     |                     |
+| First day of the conference   | T 2022/10/03     | T **2024/06/03**                    |                     |
 
 Communication examples
 ------------------------------------------------------------------------------
@@ -161,27 +165,11 @@ Communication examples
 [CoCNA23-TrackReminder]: https://lists.apache.org/thread/2jzn0f2dp6wmhkcjow6m4svt1jhf5yc9 "[NA] Track chairs - What's next? (Email)"
 [CoCNA23-DraftSchedule]: https://lists.apache.org/thread/2ljwqoot1tjr8wt8h21tz71vs4wyjgod "Track Chairs: DRAFT Schedule for your review (Email)"
 [CoCNA23-Schedule]: https://lists.apache.org/thread/9jxst6kbs31bd833os7c23b4p1pvvf5f "[Announce] Breakout Schedule for Community Over Code NA Available"
-
-ApacheCon 2022 Tracks
-------------------------------------------------------------------------------
-
-* Big Data
-* Cassandra
-* Cloud Runtime/Cloud Native
-* CloudStack
-* Community
-* Data Engineering
-* FinTech
-* Geospatial and Remote Sensing
-* Groovy
-* Highlights
-* Incubator
-* Internet of Things
-* Libraries, Frameworks and Developer Tools
-* Performance Engineering
-* Pulsar Event Streaming
-* Search (Lucene/Solr)
-* Tomcat
+[CoCEU24-CFT]: https://lists.apache.org/thread/b6mhv3xvzd5y393g2s75ottvmb66ogm5 "[EU Tracks] Call for Tracks - Community over Code EU 2024 Bratislava"
+[CoCEU24-CFT-Members]: https://lists.apache.org/thread/kr77d3xg5wnhx4lwmr8h838pndh54l90 "[ANNOUNCE] Call for Tracks - Community over Code EU 2024 Bratislava"
+[CoCEU24-CFT-Announce]: https://lists.apache.org/thread/r2k69sjlqpl3zkfttjcfl8f8kcr313c4 "[ANNOUNCE] Call for Tracks - Community over Code EU 2024 Bratislava"
+[CoCEU24-CFT-theasf-slack]: https://the-asf.slack.com/archives/CEN3XCEQL/p1692723812188309
+[CoCEU24-CFT-apachecon-slack]: https://apachecon.slack.com/archives/CLFEXL2S2/p1692723401146409
 
 Call for Tracks
 ==============================================================================
@@ -203,14 +191,15 @@ Questions:
 
 Audience:
 
-* [planners@apachecon.com] (Most previous track leads are subscribed)
-* Announce on apachecon slack (#general channel), and on the-asf slack #communityovercode and #comm-over-code-eu
+* [planners@apachecon.com][CoCEU24-CFT] (Most previous track leads are subscribed)
+* [members@apache.org][CoCEU24-CFT-Members] and [announce@apache.org][CoCEU24-CFT-Announce] and 
+* Announce on apachecon slack (#community-over-code channel), and on the-asf slack #communityovercode
 
-Call for Tracks Draft
+Call for Tracks
 ------------------------------------------------------------------------------
 
 It's back *and* it's new!
-We're excited to announce that the first edition of Community over Code Europe (formerly known as ApacheCon EU) will be held at the Radisson Blu Carlton Hotel in Bratislava, Slovenia from June 03-05, 2024!
+We're excited to announce that the first edition of Community over Code Europe (formerly known as ApacheCon EU) will be held at the Radisson Blu Carlton Hotel in Bratislava, Slovakia from June 03-05, 2024!
 This eagerly anticipated event will be our first live EU conference since 2019.
 
 We are eager to craft an exceptional experience for all attendees, and we're looking for your help.
@@ -244,7 +233,42 @@ Additionally, we are thrilled to introduce a new feature this year: a poster ses
 This addition will provide an excellent platform for showcasing high-level projects and incubator initiatives in a visually engaging manner.
 We believe this will foster lively discussions and facilitate networking opportunities among participants.
 
-\[1]: https://events.apache.org/involved/mailing-lists.html "Apache Conferences and Events Mailing Lists" 
+\[1]: https://events.apache.org/involved/mailing-lists.html "Apache Conferences and Events Mailing Lists"
+
+Tracks
+------------------------------------------------------------------------------
+
+Community over Code 2024 Tracks
+
+| Room | Sat               | Sun                     | Mon                            | Tue                |
+|------|-------------------|-------------------------|--------------------------------|--------------------|
+| C3   | Groovy            | (*same*)                | Fintech                        | (*same*)           |
+| C4   | Search            | (*same*)                | Community                      | (*same*)           |
+| 102  | Streaming         | (*same*)                | Data Engineering               | Geospatial         |
+| 103  | Big Data: Storage | (*same*)                | Big Data: Compute              | (*same*)           |
+| 104  | Incubator         | Performance Engineering | Serverside Chat with ASF Infra | Frameworks         |
+| 108  | API/Microservices | Sustainability          | Content Wrangling Track        | (*empty*)          |
+| 109  | Cloud and Runtime | Tomcat and httpd        | Highlights                     | Internet of Things |
+
+ApacheCon NA 2022 Tracks
+
+* Big Data
+* Cassandra
+* Cloud Runtime/Cloud Native
+* CloudStack
+* Community
+* Data Engineering
+* FinTech
+* Geospatial and Remote Sensing
+* Groovy
+* Highlights
+* Incubator
+* Internet of Things
+* Libraries, Frameworks and Developer Tools
+* Performance Engineering
+* Pulsar Event Streaming
+* Search (Lucene/Solr)
+* Tomcat
 
 Call for Presentations
 ==============================================================================
