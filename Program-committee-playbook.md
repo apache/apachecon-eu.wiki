@@ -238,6 +238,19 @@ We believe this will foster lively discussions and facilitate networking opportu
 Tracks
 ------------------------------------------------------------------------------
 
+### Proposals
+
+* [Incubator][CoCEU24-CFT-Proposal-Incubator]
+* [Community][CoCEU24-CFT-Proposal-Community]
+* [Big Data Storage][CoCEU24-CFT-Proposal-BigData]
+* [Big Data Compute][CoCEU24-CFT-Proposal-BigData]
+
+[CoCEU24-CFT-Proposal-Community]: https://lists.apache.org/thread/1k6tg6gb6ngctk03sjg18c0sp3rn5mf6
+[CoCEU24-CFT-Proposal-Incubator]: https://lists.apache.org/thread/jcskrlm9r3lc8nw5pbjrp0t19n9d0yms
+[CoCEU24-CFT-Proposal-BigData]: https://lists.apache.org/thread/46vqw2t1s4clb25hb1mnkkbt2c3jntr4
+
+### Past events
+
 Community over Code 2024 Tracks
 
 | Room | Sat               | Sun                     | Mon                            | Tue                |
