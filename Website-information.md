@@ -32,6 +32,7 @@ The purpose of this document is to have the information needed for the event web
 ​
 ### Additional pages (footer menu)
 ​
+* Previous editions
 * Code of conduct
 * Privacy policy
 * Team
