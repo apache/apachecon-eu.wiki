@@ -245,11 +245,17 @@ Tracks
 * [Big Data Storage][CoCEU24-CFT-Proposal-BigData]
 * [Big Data Compute][CoCEU24-CFT-Proposal-BigData]
 * [Poster][CoCEU24-CFT-Proposal-Poster]
+* [Data Engineering][CoCEU24-CFT-Proposal-DataEngineering]
+* [Groovy][CoCEU24-CFT-Proposal-Groovy]
+* [Performance Engineering][CoCEU24-CFT-Proposal-PerformanceEngineering]
 
 [CoCEU24-CFT-Proposal-Community]: https://lists.apache.org/thread/1k6tg6gb6ngctk03sjg18c0sp3rn5mf6
 [CoCEU24-CFT-Proposal-Incubator]: https://lists.apache.org/thread/jcskrlm9r3lc8nw5pbjrp0t19n9d0yms
 [CoCEU24-CFT-Proposal-BigData]: https://lists.apache.org/thread/46vqw2t1s4clb25hb1mnkkbt2c3jntr4
 [CoCEU24-CFT-Proposal-Poster]: https://lists.apache.org/thread/0jzckz0rwdwmyspmlzjznkwk7sjymvt6
+[CoCEU24-CFT-Proposal-DataEngineering]: https://lists.apache.org/thread/m89pmtl63c2wmrw8c0kp0m16pdy73ylw
+[CoCEU24-CFT-Proposal-Groovy]: https://lists.apache.org/thread/l6zwfnbwtynx6625nkoxofzozy6b9hs1
+[CoCEU24-CFT-Proposal-PerformanceEngineering]: https://lists.apache.org/thread/l6zwfnbwtynx6625nkoxofzozy6b9hs1
 
 ### Past events
 
