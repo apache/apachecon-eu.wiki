@@ -3,8 +3,8 @@ The purpose of this document is to have the information needed for the event web
 ## Code and hosting
 ​
 * Repo: https://github.com/apache/apachecon-eu 
-* Base url:
-* Hosted at:
+* Base url: https://eu.communityovercode.org
+* Hosted at: Github Pages
 * How/who manages hosting:
 * How/who manages DNS:
 ​
