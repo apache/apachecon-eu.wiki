@@ -18,6 +18,9 @@ Goals
   - Publishing the schedule and reference materials
   - Making slides and videos available after the conference?
 
+* **This document doesn't contain personal identifiable information about committee members, track leads, speakers, etc.**
+  - It does link to other sources (websites, social media and public/private mailing lists) with this type of information.
+
 Questions
 ------------------------------------------------------------------------------
 
