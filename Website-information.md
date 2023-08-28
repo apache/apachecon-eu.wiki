@@ -10,8 +10,9 @@ The purpose of this document is to have the information needed for the event web
 ​
 ## Basic information
 ​
-* Short description (1 sentence, for metadata in social media previews):
-* Tagline (optional)
+* Short description: Community Over Code Europe is the annual gathering in Europe of the Apache Software Foundation community.
+* Tagline:
+  * Merge with the ASF EUniverse
 * About (1-2 paragraphs):
 ​
 ## Design guidelines
