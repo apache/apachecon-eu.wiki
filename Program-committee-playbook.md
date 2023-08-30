@@ -67,8 +67,8 @@ ACNA 2022 / CoC NA 2023 Structure
 | 12h10 | 40m      | Talk 2       |
 | 12h50 | 90m      | **Lunch**    |
 | 14h20 | 40m +10  | Talk 3       |
-| 15h10 | 40m +10  | Talk 4       |
-| 15h40 | 30m      | **Coffee**   |
+| 15h10 | 40m      | Talk 4       |
+| 15h40 | 20m      | **Coffee**   |
 | 16h10 | 40m +10  | Talk 5       |
 | 17h00 | 40m +10  | Talk 6       |
 | 17h50 | 40m      | Talk 7 / BOF |
