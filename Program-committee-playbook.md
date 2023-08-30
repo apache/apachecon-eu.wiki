@@ -260,7 +260,7 @@ Tracks
 [CoCEU24-CFT-Proposal-Poster]: https://lists.apache.org/thread/0jzckz0rwdwmyspmlzjznkwk7sjymvt6
 [CoCEU24-CFT-Proposal-DataEngineering]: https://lists.apache.org/thread/m89pmtl63c2wmrw8c0kp0m16pdy73ylw
 [CoCEU24-CFT-Proposal-Groovy]: https://lists.apache.org/thread/l6zwfnbwtynx6625nkoxofzozy6b9hs1
-[CoCEU24-CFT-Proposal-PerformanceEngineering]: https://lists.apache.org/thread/l6zwfnbwtynx6625nkoxofzozy6b9hs1
+[CoCEU24-CFT-Proposal-PerformanceEngineering]: https://lists.apache.org/thread/747yh8r3ggfjj50bhjhxlv24b3mpy6cj
 [CoCEU24-CFT-Proposal-CloudStack]: https://lists.apache.org/thread/fvxbpv6prhj27yg86g9fo2mklyp1v456
 [CoCEU24-CFT-Proposal-Fintech]: https://lists.apache.org/thread/xks44shqq28f5wy37wvbqrr3rtwsps7d
 
