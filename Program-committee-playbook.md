@@ -241,7 +241,7 @@ We believe this will foster lively discussions and facilitate networking opportu
 Tracks
 ------------------------------------------------------------------------------
 
-### Proposals
+### Community over Code 2024 Proposals
 
 * [Incubator][CoCEU24-CFT-Proposal-Incubator]
 * [Community][CoCEU24-CFT-Proposal-Community]
@@ -253,6 +253,15 @@ Tracks
 * [Performance Engineering][CoCEU24-CFT-Proposal-PerformanceEngineering]
 * [Apache CloudStack][CoCEU24-CFT-Proposal-CloudStack]
 * [Fintech][CoCEU24-CFT-Proposal-Fintech]
+
+| Room       | Mon    | Tue      | Wed      | 
+|------------|--------|----------|----------|
+| Melody     |        |          |          |
+| Rhapsody   |        |          |          |
+| Symphony   |        |          |          |
+| Mirror     |        |          |          |
+| Carleton 1 | Poster | (*same*) | (*same*) |
+| Carleton 2 |        |          |          |
 
 [CoCEU24-CFT-Proposal-Community]: https://lists.apache.org/thread/1k6tg6gb6ngctk03sjg18c0sp3rn5mf6
 [CoCEU24-CFT-Proposal-Incubator]: https://lists.apache.org/thread/jcskrlm9r3lc8nw5pbjrp0t19n9d0yms
