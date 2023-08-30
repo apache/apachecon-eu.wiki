@@ -251,6 +251,8 @@ Tracks
 * [Data Engineering][CoCEU24-CFT-Proposal-DataEngineering]
 * [Groovy][CoCEU24-CFT-Proposal-Groovy]
 * [Performance Engineering][CoCEU24-CFT-Proposal-PerformanceEngineering]
+* [Apache CloudStack][CoCEU24-CFT-Proposal-CloudStack]
+* [Fintech][CoCEU24-CFT-Proposal-Fintech]
 
 [CoCEU24-CFT-Proposal-Community]: https://lists.apache.org/thread/1k6tg6gb6ngctk03sjg18c0sp3rn5mf6
 [CoCEU24-CFT-Proposal-Incubator]: https://lists.apache.org/thread/jcskrlm9r3lc8nw5pbjrp0t19n9d0yms
@@ -259,6 +261,8 @@ Tracks
 [CoCEU24-CFT-Proposal-DataEngineering]: https://lists.apache.org/thread/m89pmtl63c2wmrw8c0kp0m16pdy73ylw
 [CoCEU24-CFT-Proposal-Groovy]: https://lists.apache.org/thread/l6zwfnbwtynx6625nkoxofzozy6b9hs1
 [CoCEU24-CFT-Proposal-PerformanceEngineering]: https://lists.apache.org/thread/l6zwfnbwtynx6625nkoxofzozy6b9hs1
+[CoCEU24-CFT-Proposal-CloudStack]: https://lists.apache.org/thread/fvxbpv6prhj27yg86g9fo2mklyp1v456
+[CoCEU24-CFT-Proposal-Fintech]: https://lists.apache.org/thread/xks44shqq28f5wy37wvbqrr3rtwsps7d
 
 ### Past events
 
