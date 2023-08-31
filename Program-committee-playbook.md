@@ -253,6 +253,7 @@ Tracks
 * [Performance Engineering][CoCEU24-CFT-Proposal-PerformanceEngineering]
 * [Apache CloudStack][CoCEU24-CFT-Proposal-CloudStack]
 * [Fintech][CoCEU24-CFT-Proposal-Fintech]
+* [Tomcat, Httpd and other servers][CoCEU24-CFT-Proposal-TomcatHttpdOtherServers]
 
 | Room       | Mon    | Tue      | Wed      | 
 |------------|--------|----------|----------|
@@ -272,6 +273,7 @@ Tracks
 [CoCEU24-CFT-Proposal-PerformanceEngineering]: https://lists.apache.org/thread/747yh8r3ggfjj50bhjhxlv24b3mpy6cj
 [CoCEU24-CFT-Proposal-CloudStack]: https://lists.apache.org/thread/fvxbpv6prhj27yg86g9fo2mklyp1v456
 [CoCEU24-CFT-Proposal-Fintech]: https://lists.apache.org/thread/xks44shqq28f5wy37wvbqrr3rtwsps7d
+[CoCEU24-CFT-Proposal-TomcatHttpdOtherServers]: https://lists.apache.org/thread/7bhpzyv23ytyfk9tw3n1nhogq261ww84
 
 ### Past events
 
