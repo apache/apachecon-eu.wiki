@@ -254,6 +254,7 @@ Tracks
 * [Apache CloudStack][CoCEU24-CFT-Proposal-CloudStack]
 * [Fintech][CoCEU24-CFT-Proposal-Fintech]
 * [Tomcat, Httpd and other servers][CoCEU24-CFT-Proposal-TomcatHttpdOtherServers]
+* [Cassandra][CoCEU24-CFT-Proposal-Cassandra]
 
 | Room       | Mon    | Tue      | Wed      | 
 |------------|--------|----------|----------|
@@ -274,6 +275,7 @@ Tracks
 [CoCEU24-CFT-Proposal-CloudStack]: https://lists.apache.org/thread/fvxbpv6prhj27yg86g9fo2mklyp1v456
 [CoCEU24-CFT-Proposal-Fintech]: https://lists.apache.org/thread/xks44shqq28f5wy37wvbqrr3rtwsps7d
 [CoCEU24-CFT-Proposal-TomcatHttpdOtherServers]: https://lists.apache.org/thread/7bhpzyv23ytyfk9tw3n1nhogq261ww84
+[CoCEU24-CFT-Proposal-Cassandra]: https://lists.apache.org/thread/lwocj6fvt4dk9vffrzx81y3n40vvw3rs
 
 ### Past events
 
