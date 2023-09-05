@@ -256,6 +256,7 @@ Tracks
 * [Tomcat, Httpd and other servers][CoCEU24-CFT-Proposal-TomcatHttpdOtherServers]
 * [Cassandra][CoCEU24-CFT-Proposal-Cassandra]
 * [API & Microservices][CoCEU24-CFT-Proposal-API-and-Microservices]
+* [IoT][CoCEU24-CFT-Proposal-IoT]
 
 | Room       | Mon    | Tue      | Wed      | 
 |------------|--------|----------|----------|
@@ -278,6 +279,7 @@ Tracks
 [CoCEU24-CFT-Proposal-TomcatHttpdOtherServers]: https://lists.apache.org/thread/7bhpzyv23ytyfk9tw3n1nhogq261ww84
 [CoCEU24-CFT-Proposal-Cassandra]: https://lists.apache.org/thread/lwocj6fvt4dk9vffrzx81y3n40vvw3rs
 [CoCEU24-CFT-Proposal-API-and-Microservices]: https://lists.apache.org/thread/75pcpx4g5263n0p8vr04c2fxzyx38ymr
+[CoCEU24-CFT-Proposal-IoT]: https://lists.apache.org/thread/08yrvjsn0x060fr1l45gz645r9z0lmwr
 
 ### Past events
 
