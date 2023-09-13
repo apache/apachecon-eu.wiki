@@ -114,20 +114,22 @@ Estimation
 
 (Estimated dates are based on ACNA 2022)
 
-| What                          | ACNA 22          | CoC EU 24                           | Notes               |
-|-------------------------------|------------------|-------------------------------------|---------------------|
-| Call for Tracks               | T-216 2022/03/01 | T-286 **[2023/08/22][CoCEU24-CFT]** | Just after CoC Asia |
-| Call for Tracks closes        | T-202 2022/03/15 | T-272 **2023/09/05**                |                     |
-| Announce tracks               | T-195 2022/03/22 | T-265 **2023/09/12**                |                     |
-| Call for Reviewers            | T-192 2022/03/25 | T-XX **2023/**                      |                     |
-| Call for Presentations        | T-187 2022/03/30 | T-240 **2023/10/07**                | CoC NA              |
-| Call for keynote suggestions  | T-158 2022/04/28 | T-158 **2023/12/28**                |                     |
-| Call for Presentations closes | T-133 2022/05/23 | T-133 **2024/01/22**                |                     |
-| Track allotments finalized    | T-124 2022/06/01 | T-124 **2024/01/31**                |                     |
-| Track schedules due           | T-115 2022/06/10 | T-115 **2024/02/09**                |                     |
-| Speaker notifications sent    | T-102 2022/06/23 | T-102 **2024/02/22**                |                     |
-| Schedule announced to public  |                  |                                     |                     |
-| First day of the conference   | T 2022/10/03     | T **2024/06/03**                    |                     |
+| What                          | ACNA 22          | CoC EU 24                                    | Notes               |
+|-------------------------------|------------------|----------------------------------------------|---------------------|
+| Call for Tracks               | T-216 2022/03/01 | T-286 **[2023/08/22][CoCEU24-CFT]**          | Just after CoC Asia |
+| Call for Tracks               | T-216 2022/03/01 | T-271 **[2023/09/06][CoCEU24-CFT-LastCall]** |                     |
+| Call for Tracks closes        | T-202 2022/03/15 | T-272 **2023/09/05**                         |                     |
+| Announce tracks               | T-195 2022/03/22 | T-262 **2023/09/15**                         |                     |
+| Call for Reviewers            | T-192 2022/03/25 | T-247 **2023/09/30**                         |                     |
+| Call for Presentations        | T-187 2022/03/30 | T-240 **2023/10/07**                         | CoC NA              |
+| Call for keynote suggestions  | T-158 2022/04/28 | T-158 **2023/12/28**                         |                     |
+| Call for Presentations closes | T-133 2022/05/23 | T-133 **2024/01/22**                         |                     |
+| Track allotments finalized    | T-124 2022/06/01 | T-124 **2024/01/31**                         |                     |
+| Track schedules due           | T-115 2022/06/10 | T-115 **2024/02/09**                         |                     |
+| Speaker notifications sent    | T-102 2022/06/23 | T-102 **2024/02/22**                         |                     |
+| Speaker confirmation deadline |                  |                                              |                     |
+| Schedule announced to public  |                  | T-61 **2024/04/03**                          |                     |
+| First day of the conference   | T 2022/10/03     | T **2024/06/03**                             |                     |
 
 Communication examples
 ------------------------------------------------------------------------------
@@ -173,6 +175,7 @@ Communication examples
 [CoCEU24-CFT-Announce]: https://lists.apache.org/thread/r2k69sjlqpl3zkfttjcfl8f8kcr313c4 "[ANNOUNCE] Call for Tracks - Community over Code EU 2024 Bratislava"
 [CoCEU24-CFT-theasf-slack]: https://the-asf.slack.com/archives/CEN3XCEQL/p1692723812188309
 [CoCEU24-CFT-apachecon-slack]: https://apachecon.slack.com/archives/CLFEXL2S2/p1692723401146409
+[CoCEU24-CFT-LastCall]: https://lists.apache.org/thread/jc6ljnfzxmzjlx5xon511qmpqsmtf944
 
 Call for Tracks
 ==============================================================================
@@ -195,10 +198,17 @@ Questions:
 Audience:
 
 * [planners@apachecon.com][CoCEU24-CFT] (Most previous track leads are subscribed)
-* [members@apache.org][CoCEU24-CFT-Members] and [announce@apache.org][CoCEU24-CFT-Announce] and 
-* Announce on apachecon slack (#community-over-code channel), and on the-asf slack #communityovercode
+* [members@apache.org][CoCEU24-CFT-Members] and [announce@apache.org][CoCEU24-CFT-Announce]
+* Announce on slack: 
+  - [#communityovercode][CoCEU24-CFT-theasf-slack] on the the-asf workspace
+  - [#community-over-code][CoCEU24-CFT-apachecon-slack] on the apachecon workspace
 
-Call for Tracks
+Notes:
+
+* The CFT got taken up and published to LinkedIn
+* Next time, clarify that this is a step before the CFP, which will be held later
+
+Call for Tracks text
 ------------------------------------------------------------------------------
 
 It's back *and* it's new!
@@ -259,14 +269,15 @@ Tracks
 * [IoT][CoCEU24-CFT-Proposal-IoT]
 * [Search][CoCEU24-CFT-Proposal-Search]
 
-| Room       | Mon    | Tue      | Wed      | 
-|------------|--------|----------|----------|
-| Melody     |        |          |          |
-| Rhapsody   |        |          |          |
-| Symphony   |        |          |          |
-| Mirror     |        |          |          |
-| Carleton 1 | Poster | (*same*) | (*same*) |
-| Carleton 2 |        |          |          |
+| Room       | Mon AM | Mon PM   | Tue AM   | Tue PM   | Wed AM   | Wed PM   |
+|------------|--------|----------|----------|----------|----------|----------|
+| Melody     |        |          |          |          |          |          |
+| Rhapsody   |        |          |          |          |          |          |
+| Symphony   |        |          |          |          |          |          |
+| Mirror     |        |          |          |          |          |          |
+| Carleton 1 | Poster | (*same*) | (*same*) | (*same*) | (*same*) | (*same*) |
+| Carleton 2 |        |          |          |          |          |          |
+| Restaurant |        |          |          |          |          |          |
 
 [CoCEU24-CFT-Proposal-Community]: https://lists.apache.org/thread/1k6tg6gb6ngctk03sjg18c0sp3rn5mf6
 [CoCEU24-CFT-Proposal-Incubator]: https://lists.apache.org/thread/jcskrlm9r3lc8nw5pbjrp0t19n9d0yms
