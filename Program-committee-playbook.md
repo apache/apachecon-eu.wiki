@@ -73,38 +73,50 @@ ACNA 2022 / CoC NA 2023 Structure
 | 17h00 | 40m +10  | Talk 6       |
 | 17h50 | 40m      | Talk 7 / BOF |
 
-CoC EU 2024 [Suggested structure][CoCEU24Tracker] Radisson Blu Carleton
+CoC EU 2024 [Suggested structure][CoCEU24Timing] Radisson Blu Carleton
 ------------------------------------------------------------------------------
+
+### Rooms
 
 * Harmony Hall (380), breaks out into:
   - Melody (80)
   - Symphony (80)
   - Rhapsody (80)
-* Carleton Hall (80) (with obstructing pillars?)
-* Community lounge (??)
-* 8 talks per day in 4 rooms ==> 96 talks
-* **Two types of talks: 30min and 40min ??**
+  - We will use Harmony Hall for the welcome and keynotes, and the first coffee break to separate into the smaller rooms.
+  - We can join the rooms again for the Talk 9 slot on the last day (lightning talks, closing and hypotonicity).
+* Carleton Hall (80)
+  - There are obstructing pillars in the room in the large configuration.
+  - We'll use this space for posters and part of the coffee / social space.
+  - There's a opportunity to separate out half the room with dividers for social space.
+* The restaurant is available after lunch for self-organised get-togethers.
+* Mirror lounge (40)
 
-| Start | Duration | Note          |
-|-------|----------|---------------|
-| 08h15 | 15m      | Welcome       |
-| 08h30 | 30m      | All 1         |
-| 09h00 | 30m      | All 2         |
-| 09h30 | 30m      | All 3         |
-| 10h00 | 30m      | **Break**     |
-| 10h30 | 40m      | Talk 1        |
-| 11h15 | 40m      | Talk 2        |
-| 12h00 | 40m      | Talk 3        |
-| 12h40 | 60m      | **Lunch**     |
-| 13h40 | 30m      | Talk 4        |
-| 14h10 | 30m      | Talk 5        |
-| 14h40 | 20m      | **Break**     |
-| 15h00 | 40m      | Talk 6        |
-| 15h45 | 40m      | Talk 7        |
-| 16h30 | 40m      | Talk 8        |
-| 17h10 | 90m      | **Reception** |
+### Structure
 
-[CoCEU24Tracker]: https://docs.google.com/spreadsheets/d/1VM3FPsZviPm5Ln9BRzzQYR52EA5TrNHhQCcuR7MAd0E/edit#gid=354354676 "Community Over Code 24 Tracker"
+* 8 talks per day in 4 rooms ==> 12 room·days or 96 talks
+* The last Talk 9 can be assigned to Birds of a Feather, or requested by the track using Talk 8 for a bonus talk (with a compelling reason).
+* The last Talk 9 on the last day should be a closing session.
+
+| Start | Duration | Note         |
+|-------|----------|--------------|
+| 09h00 | 15m +5   | Welcome      |
+| 09h20 | 30m +5   | All 1        |
+| 09h55 | 30m      | All 2        |
+| 10h25 | 45m      | **Coffee**   |
+| 11h10 | 30m +10  | Talk 1       |
+| 11h50 | 30m +10  | Talk 2       |
+| 12h30 | 30m      | Talk 3       |
+| 13h00 | 60m      | **Lunch**    |
+| 14h00 | 30m +10  | Talk 4       |
+| 14h40 | 30m +10  | Talk 5       |
+| 15h20 | 30m      | Talk 6       |
+| 15h50 | 20m      | **Coffee**   |
+| 16h10 | 30m +10  | Talk 7       |
+| 16h50 | 30m +10  | Talk 8       |
+| 17h30 | 30m      | Talk 9 / BOF |
+| 18h00 |          | End of day   |
+
+[CoCEU24Tracker]: https://docs.google.com/spreadsheets/d/12d0limACpfYxIa999t-tbOAB3Dr-_jWuRVmg9pKL8W0/edit?usp=sharing "Community Over Code 24 Timing"
 
 Timeline
 ==============================================================================
@@ -357,12 +369,20 @@ Foundation, Apache projects, or the communities around those projects.
 We are specifically looking for presentations in the following
 catetegories:
 
-Track A
-Track B
-Track C
-Track D
-...
-
+* API & Microservices
+* Big Data Compute
+* Big Data Storage
+* Cassandra
+* CloudStack
+* Community
+* Data Engineering
+* Fintech
+* Groovy
+* Incubator
+* IoT
+* Performance Engineering
+* Search
+* Tomcat, Httpd and other servers
 
 Additionally, we are thrilled to introduce a new feature this year: a
 poster session. This addition will provide an excellent platform for
@@ -374,6 +394,24 @@ All my best, and thanks so much for your participation,
 
 Ryan Skraba (on behalf of the program committee)
 ```
+
+To do 
+==============================================================================
+
+* Don't forget to list the track leads in the schedule.
+* Mention the tracks and track leads in the opening remarks every morning.
+* Coordinate hosting the talks in your track with TAC.
+* Prepare for each talk:
+  - Ask the speaker if they want to be introduced, if so, obtain the intro they want.
+  - If there's a Q&A part, prepare a pertinent question to launch the discussion (ask the speaker if necessary).
+* At the talk:
+  - Arrive early to a talk and ensure speaker has everything they need.
+  - Ensure no technical issues in the room.
+  - Introduce the speaker.
+  - Part way through the talk, count the room! These stats are important.
+  - 10 minute end of talk warning
+  - 5 minute end of talk warning
+  - End the talk.
 
 Resources
 ==============================================================================
