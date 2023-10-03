@@ -348,8 +348,38 @@ Goals:
 * **Fill the conference with useful, interesting talks that people want to see**
 * Provide opportunities for new speakers, in an welcoming, inclusive environment.
 
+Audience:
+
+* [Conference website][CoCEU24-CFP]
+* [planners@apachecon.com][CoCEU24-CFP-Planners]
+* [members@apache.org][CoCEU24-CFP-Members] and [announce@apache.org][CoCEU24-CFP-Announce]
+* [dev@][CoCEU24-CFP-dev] for every project at the ASF
+* Announce on slack: 
+  - [#communityovercode][CoCEU24-CFP-theasf-slack] on the the-asf workspace
+  - [#community-over-code][CoCEU24-CFP-apachecon-slack] on the apachecon workspace
+* ASF Social media:
+  - [Twitter][CoCEU24-CFP-Twitter]
+  - [LinkedIn][CoCEU24-CFP-LinkedIn]
+
+[CoCEU24-CFP]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-Planners]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-Members]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-Announce]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-dev]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-theasf-slack]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-apachecon-slack]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-Twitter]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-LinkedIn]: https://eu.communityovercode.org "TODO"
+
 Call for Presentations Draft
 ------------------------------------------------------------------------------
+
+`dev@` list preamble:
+
+```
+(Note: You are receiving this because you are subscribed to the dev@
+list for one or more Apache Software Foundation projects.)
+```
 
 ```
 It's back *and* it's new!
@@ -362,7 +392,7 @@ conference since 2019.
 
 The Call for Presentations (CFP) for Community Over Code EU 2023 is 
 now open at https://communityovercode.org/call-for-presentations/, 
-and will close XX.YY.ZZZZ 23:59:59 GMT.
+and will close 2024/01/22 23:59:59 GMT.
 
 We welcome submissions on any topic related to the Apache Software
 Foundation, Apache projects, or the communities around those projects.
@@ -393,6 +423,8 @@ facilitate networking opportunities among participants.
 All my best, and thanks so much for your participation,
 
 Ryan Skraba (on behalf of the program committee)
+
+[Countdown]: https://www.timeanddate.com/countdown/to?iso=20240122T2359&p0=1440
 ```
 
 To do 
