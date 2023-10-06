@@ -397,7 +397,7 @@ and will close 2024/01/22 23:59:59 GMT.
 We welcome submissions on any topic related to the Apache Software
 Foundation, Apache projects, or the communities around those projects.
 We are specifically looking for presentations in the following
-catetegories:
+categories:
 
 * API & Microservices
 * Big Data Compute
