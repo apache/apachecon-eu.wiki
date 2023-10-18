@@ -174,7 +174,7 @@ Communication examples
 [CoCAsia23CFP-Twitter]: https://twitter.com/TheASF/status/1663344745983234048 "Call for Presentations (Twitter)"
 [CoCNA23-CFP-Accepted]: https://lists.apache.org/thread/sn74nomzfvmot317z6dljb05bnko8w30 "Speaker notifications example"
 [CoCNA23-CFP-News]: https://news.apache.org/foundation/entry/announcing-our-annual-event-community-over-code "Call for Presentations (News)"
-[CoCNA23-CFP-Site]: https://communityovercode.org/call-for-presentations/ "Call for Presentations (Site)"
+[CoCNA23-CFP-Site]: https://eu.communityovercode.org/blog/cfp-open/ "Call for Presentations (Site)"
 [CoCNA23-CFP-Twitter]: https://news.apache.org/foundation/entry/announcing-our-annual-event-community-over-code "Call for Presentations (Twitter)"
 [CoCNA23-CFP]: https://lists.apache.org/thread/c86dog0pzb2pphrt0kshjnnzmd0mqpfk "Call for Presentations CoC NA 2023 (Email)"
 [CoCNA23-CFT]: https://lists.apache.org/thread/w1kmo97osfyts73mf3kbqobtc2zhc15h "Call for Tracks CoC NA 2023 (Email)"
@@ -391,7 +391,7 @@ Radisson Blu Carlton Hotel in Bratislava, Slovakia from June 03-05,
 conference since 2019.
 
 The Call for Presentations (CFP) for Community Over Code EU 2023 is 
-now open at https://communityovercode.org/call-for-presentations/, 
+now open at https://eu.communityovercode.org/blog/cfp-open/, 
 and will close 2024/01/22 23:59:59 GMT.
 
 We welcome submissions on any topic related to the Apache Software
