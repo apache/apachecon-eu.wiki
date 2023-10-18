@@ -386,7 +386,7 @@ It's back *and* it's new!
 
 We're excited to announce that the first edition of Community over
 Code Europe (formerly known as ApacheCon EU) will be held at the
-Radisson Blu Carlton Hotel in Bratislava, Slovenia from June 03-05,
+Radisson Blu Carlton Hotel in Bratislava, Slovakia from June 03-05,
 2024! This eagerly anticipated event will be our first live EU
 conference since 2019.
 
