@@ -131,16 +131,16 @@ Estimation
 | Call for Tracks               | T-216 2022/03/01 | T-286 **[2023/08/22][CoCEU24-CFT]**          | Just after CoC Asia |
 | Call for Tracks               | T-216 2022/03/01 | T-271 **[2023/09/06][CoCEU24-CFT-LastCall]** |                     |
 | Call for Tracks closes        | T-202 2022/03/15 | T-272 **2023/09/05**                         |                     |
-| Announce tracks               | T-195 2022/03/22 | T-262 **2023/09/15**                         |                     |
-| Call for Reviewers            | T-192 2022/03/25 | T-247 **2023/09/30**                         |                     |
+| Announce tracks               | T-195 2022/03/22 |                                              |                     |
+| Call for Reviewers            | T-192 2022/03/25 |                                              |                     |
 | Call for Presentations        | T-187 2022/03/30 | T-240 **2023/10/07**                         | CoC NA              |
 | Call for keynote suggestions  | T-158 2022/04/28 | T-158 **2023/12/28**                         |                     |
-| Call for Presentations closes | T-133 2022/05/23 | T-133 **2024/01/22**                         |                     |
-| Track allotments finalized    | T-124 2022/06/01 | T-124 **2024/01/31**                         |                     |
-| Track schedules due           | T-115 2022/06/10 | T-115 **2024/02/09**                         |                     |
-| Speaker notifications sent    | T-102 2022/06/23 | T-102 **2024/02/22**                         |                     |
-| Speaker confirmation deadline |                  |                                              |                     |
-| Schedule announced to public  |                  | T-61 **2024/04/03**                          |                     |
+| Call for Presentations closes | T-133 2022/05/23 | T-143 **2024/01/12**                         |                     |
+| Track allotments finalized    | T-124 2022/06/01 |                                              |                     |
+| Track schedules due           | T-115 2022/06/10 |                                              |                     |
+| Speaker notifications sent    | T-102 2022/06/23 | T-98 **2024/02/26**                          |                     |
+| Speaker confirmation deadline |                  | T-94 **2024/03/01**                          |                     |
+| Schedule announced to public  |                  | T-90 **2024/03/05**                          |                     |
 | First day of the conference   | T 2022/10/03     | T **2024/06/03**                             |                     |
 
 Communication examples
@@ -172,22 +172,22 @@ Communication examples
 [ACNA22-TrackNum]: https://lists.apache.org/thread/znz2j5mgvlwlxvn7hngh2w1735z65lb6 "Track allotments (Email)"
 [ACNA22-TrackReminder]: https://lists.apache.org/thread/w07pcmjmc49b5p1lctfzg6qq37bxddjg "Reminder: Track Schedules Deadline (Email)"
 [CoCAsia23CFP-Twitter]: https://twitter.com/TheASF/status/1663344745983234048 "Call for Presentations (Twitter)"
+[CoCEU24-CFT]: https://lists.apache.org/thread/b6mhv3xvzd5y393g2s75ottvmb66ogm5 "[EU Tracks] Call for Tracks - Community over Code EU 2024 Bratislava"
+[CoCEU24-CFT-Announce]: https://lists.apache.org/thread/r2k69sjlqpl3zkfttjcfl8f8kcr313c4 "[ANNOUNCE] Call for Tracks - Community over Code EU 2024 Bratislava"
+[CoCEU24-CFT-LastCall]: https://lists.apache.org/thread/jc6ljnfzxmzjlx5xon511qmpqsmtf944
+[CoCEU24-CFT-Members]: https://lists.apache.org/thread/kr77d3xg5wnhx4lwmr8h838pndh54l90 "[ANNOUNCE] Call for Tracks - Community over Code EU 2024 Bratislava"
+[CoCEU24-CFT-apachecon-slack]: https://apachecon.slack.com/archives/CLFEXL2S2/p1692723401146409
+[CoCEU24-CFT-theasf-slack]: https://the-asf.slack.com/archives/CEN3XCEQL/p1692723812188309
+[CoCNA23-CFP]: https://lists.apache.org/thread/c86dog0pzb2pphrt0kshjnnzmd0mqpfk "Call for Presentations CoC NA 2023 (Email)"
 [CoCNA23-CFP-Accepted]: https://lists.apache.org/thread/sn74nomzfvmot317z6dljb05bnko8w30 "Speaker notifications example"
 [CoCNA23-CFP-News]: https://news.apache.org/foundation/entry/announcing-our-annual-event-community-over-code "Call for Presentations (News)"
 [CoCNA23-CFP-Site]: https://eu.communityovercode.org/blog/cfp-open/ "Call for Presentations (Site)"
 [CoCNA23-CFP-Twitter]: https://news.apache.org/foundation/entry/announcing-our-annual-event-community-over-code "Call for Presentations (Twitter)"
-[CoCNA23-CFP]: https://lists.apache.org/thread/c86dog0pzb2pphrt0kshjnnzmd0mqpfk "Call for Presentations CoC NA 2023 (Email)"
 [CoCNA23-CFT]: https://lists.apache.org/thread/w1kmo97osfyts73mf3kbqobtc2zhc15h "Call for Tracks CoC NA 2023 (Email)"
-[CoCNA23-TrackAnnounce]: https://lists.apache.org/thread/1y1yxm3vtbqj5x0zdg8tx7vr2nl3v3rz "[NA] Track chairs - more info requested (Email)"
-[CoCNA23-TrackReminder]: https://lists.apache.org/thread/2jzn0f2dp6wmhkcjow6m4svt1jhf5yc9 "[NA] Track chairs - What's next? (Email)"
 [CoCNA23-DraftSchedule]: https://lists.apache.org/thread/2ljwqoot1tjr8wt8h21tz71vs4wyjgod "Track Chairs: DRAFT Schedule for your review (Email)"
 [CoCNA23-Schedule]: https://lists.apache.org/thread/9jxst6kbs31bd833os7c23b4p1pvvf5f "[Announce] Breakout Schedule for Community Over Code NA Available"
-[CoCEU24-CFT]: https://lists.apache.org/thread/b6mhv3xvzd5y393g2s75ottvmb66ogm5 "[EU Tracks] Call for Tracks - Community over Code EU 2024 Bratislava"
-[CoCEU24-CFT-Members]: https://lists.apache.org/thread/kr77d3xg5wnhx4lwmr8h838pndh54l90 "[ANNOUNCE] Call for Tracks - Community over Code EU 2024 Bratislava"
-[CoCEU24-CFT-Announce]: https://lists.apache.org/thread/r2k69sjlqpl3zkfttjcfl8f8kcr313c4 "[ANNOUNCE] Call for Tracks - Community over Code EU 2024 Bratislava"
-[CoCEU24-CFT-theasf-slack]: https://the-asf.slack.com/archives/CEN3XCEQL/p1692723812188309
-[CoCEU24-CFT-apachecon-slack]: https://apachecon.slack.com/archives/CLFEXL2S2/p1692723401146409
-[CoCEU24-CFT-LastCall]: https://lists.apache.org/thread/jc6ljnfzxmzjlx5xon511qmpqsmtf944
+[CoCNA23-TrackAnnounce]: https://lists.apache.org/thread/1y1yxm3vtbqj5x0zdg8tx7vr2nl3v3rz "[NA] Track chairs - more info requested (Email)"
+[CoCNA23-TrackReminder]: https://lists.apache.org/thread/2jzn0f2dp6wmhkcjow6m4svt1jhf5yc9 "[NA] Track chairs - What's next? (Email)"
 
 Call for Tracks
 ==============================================================================
@@ -291,20 +291,20 @@ Tracks
 | Carleton 2 |        |          |          |          |          |          |
 | Restaurant |        |          |          |          |          |          |
 
-[CoCEU24-CFT-Proposal-Community]: https://lists.apache.org/thread/1k6tg6gb6ngctk03sjg18c0sp3rn5mf6
-[CoCEU24-CFT-Proposal-Incubator]: https://lists.apache.org/thread/jcskrlm9r3lc8nw5pbjrp0t19n9d0yms
-[CoCEU24-CFT-Proposal-BigData]: https://lists.apache.org/thread/46vqw2t1s4clb25hb1mnkkbt2c3jntr4
-[CoCEU24-CFT-Proposal-Poster]: https://lists.apache.org/thread/0jzckz0rwdwmyspmlzjznkwk7sjymvt6
-[CoCEU24-CFT-Proposal-DataEngineering]: https://lists.apache.org/thread/m89pmtl63c2wmrw8c0kp0m16pdy73ylw
-[CoCEU24-CFT-Proposal-Groovy]: https://lists.apache.org/thread/l6zwfnbwtynx6625nkoxofzozy6b9hs1
-[CoCEU24-CFT-Proposal-PerformanceEngineering]: https://lists.apache.org/thread/747yh8r3ggfjj50bhjhxlv24b3mpy6cj
-[CoCEU24-CFT-Proposal-CloudStack]: https://lists.apache.org/thread/fvxbpv6prhj27yg86g9fo2mklyp1v456
-[CoCEU24-CFT-Proposal-Fintech]: https://lists.apache.org/thread/xks44shqq28f5wy37wvbqrr3rtwsps7d
-[CoCEU24-CFT-Proposal-TomcatHttpdOtherServers]: https://lists.apache.org/thread/7bhpzyv23ytyfk9tw3n1nhogq261ww84
-[CoCEU24-CFT-Proposal-Cassandra]: https://lists.apache.org/thread/lwocj6fvt4dk9vffrzx81y3n40vvw3rs
 [CoCEU24-CFT-Proposal-API-and-Microservices]: https://lists.apache.org/thread/75pcpx4g5263n0p8vr04c2fxzyx38ymr
+[CoCEU24-CFT-Proposal-BigData]: https://lists.apache.org/thread/46vqw2t1s4clb25hb1mnkkbt2c3jntr4
+[CoCEU24-CFT-Proposal-Cassandra]: https://lists.apache.org/thread/lwocj6fvt4dk9vffrzx81y3n40vvw3rs
+[CoCEU24-CFT-Proposal-CloudStack]: https://lists.apache.org/thread/fvxbpv6prhj27yg86g9fo2mklyp1v456
+[CoCEU24-CFT-Proposal-Community]: https://lists.apache.org/thread/1k6tg6gb6ngctk03sjg18c0sp3rn5mf6
+[CoCEU24-CFT-Proposal-DataEngineering]: https://lists.apache.org/thread/m89pmtl63c2wmrw8c0kp0m16pdy73ylw
+[CoCEU24-CFT-Proposal-Fintech]: https://lists.apache.org/thread/xks44shqq28f5wy37wvbqrr3rtwsps7d
+[CoCEU24-CFT-Proposal-Groovy]: https://lists.apache.org/thread/l6zwfnbwtynx6625nkoxofzozy6b9hs1
+[CoCEU24-CFT-Proposal-Incubator]: https://lists.apache.org/thread/jcskrlm9r3lc8nw5pbjrp0t19n9d0yms
 [CoCEU24-CFT-Proposal-IoT]: https://lists.apache.org/thread/08yrvjsn0x060fr1l45gz645r9z0lmwr
+[CoCEU24-CFT-Proposal-PerformanceEngineering]: https://lists.apache.org/thread/747yh8r3ggfjj50bhjhxlv24b3mpy6cj
+[CoCEU24-CFT-Proposal-Poster]: https://lists.apache.org/thread/0jzckz0rwdwmyspmlzjznkwk7sjymvt6
 [CoCEU24-CFT-Proposal-Search]: https://lists.apache.org/thread/739blfc4mwxoh8fs4ol41gnhn6p5d1tf
+[CoCEU24-CFT-Proposal-TomcatHttpdOtherServers]: https://lists.apache.org/thread/7bhpzyv23ytyfk9tw3n1nhogq261ww84
 
 ### Past events
 
@@ -351,9 +351,10 @@ Goals:
 Audience:
 
 * [Conference website][CoCEU24-CFP]
+* [Sessionize][CoCEU24-CFP-tool]
 * [planners@apachecon.com][CoCEU24-CFP-Planners]
 * [members@apache.org][CoCEU24-CFP-Members] and [announce@apache.org][CoCEU24-CFP-Announce]
-* [dev@][CoCEU24-CFP-dev] for every project at the ASF
+* [dev@][CoCEU24-CFP-dev] and [user@][CoCEU24-CFP-user] for every project at the ASF
 * Announce on slack: 
   - [#communityovercode][CoCEU24-CFP-theasf-slack] on the the-asf workspace
   - [#community-over-code][CoCEU24-CFP-apachecon-slack] on the apachecon workspace
@@ -361,15 +362,17 @@ Audience:
   - [Twitter][CoCEU24-CFP-Twitter]
   - [LinkedIn][CoCEU24-CFP-LinkedIn]
 
-[CoCEU24-CFP]: https://eu.communityovercode.org "TODO"
-[CoCEU24-CFP-Planners]: https://eu.communityovercode.org "TODO"
-[CoCEU24-CFP-Members]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP]: https://eu.communityovercode.org/blog/cfp-open/ "Website blog post"
 [CoCEU24-CFP-Announce]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-LinkedIn]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-Members]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-Planners]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-Twitter]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-apachecon-slack]: https://eu.communityovercode.org "TODO"
 [CoCEU24-CFP-dev]: https://eu.communityovercode.org "TODO"
 [CoCEU24-CFP-theasf-slack]: https://eu.communityovercode.org "TODO"
-[CoCEU24-CFP-apachecon-slack]: https://eu.communityovercode.org "TODO"
-[CoCEU24-CFP-Twitter]: https://eu.communityovercode.org "TODO"
-[CoCEU24-CFP-LinkedIn]: https://eu.communityovercode.org "TODO"
+[CoCEU24-CFP-tool]: https://sessionize.com/coceu-2024/ "Sessionize: Call for Speakers CoC EU 2024"
+[CoCEU24-CFP-user]: https://eu.communityovercode.org "TODO"
 
 Call for Presentations Draft
 ------------------------------------------------------------------------------
@@ -392,7 +395,7 @@ conference since 2019.
 
 The Call for Presentations (CFP) for Community Over Code EU 2023 is 
 now open at https://eu.communityovercode.org/blog/cfp-open/, 
-and will close 2024/01/22 23:59:59 GMT.
+and will close 2024/01/12 23:59:59 GMT.
 
 We welcome submissions on any topic related to the Apache Software
 Foundation, Apache projects, or the communities around those projects.
@@ -424,7 +427,7 @@ All my best, and thanks so much for your participation,
 
 Ryan Skraba (on behalf of the program committee)
 
-[Countdown]: https://www.timeanddate.com/countdown/to?iso=20240122T2359&p0=1440
+[Countdown]: https://www.timeanddate.com/countdown/to?iso=20240112T2359&p0=1440
 ```
 
 To do 
@@ -460,5 +463,5 @@ Resources
   - [Running a program committee meeting][ProgramCommitteeMeeting]
 
 [ProgramCommitteeAdvice]: https://theory.stanford.edu/~aiken/publications/trs/ProgramChair.pdf "Advice for Program Chairs (PDF)"
-[ProgramCommitteeRole]: https://www.wisdom.weizmann.ac.il/~oded/on-pc.html "The role of program committees"
 [ProgramCommitteeMeeting]: https://homes.cs.washington.edu/~mernst/advice/pc-meeting.html "Running a program committee meeting"
+[ProgramCommitteeRole]: https://www.wisdom.weizmann.ac.il/~oded/on-pc.html "The role of program committees"
