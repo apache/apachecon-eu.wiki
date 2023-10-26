@@ -381,19 +381,19 @@ Call for Presentations Draft
 
 ```
 (Note: You are receiving this because you are subscribed to the dev@
-list for one or more Apache Software Foundation projects.)
+list for one or more projects of the Apache Software Foundation.)
 ```
 
 ```
 It's back *and* it's new!
 
 We're excited to announce that the first edition of Community over
-Code Europe (formerly known as ApacheCon EU) will be held at the
+Code Europe (formerly known as ApacheCon EU) which will be held at the
 Radisson Blu Carlton Hotel in Bratislava, Slovakia from June 03-05,
 2024! This eagerly anticipated event will be our first live EU
 conference since 2019.
 
-The Call for Presentations (CFP) for Community Over Code EU 2023 is 
+The Call for Presentations (CFP) for Community Over Code EU 2024 is 
 now open at https://eu.communityovercode.org/blog/cfp-open/, 
 and will close 2024/01/12 23:59:59 GMT.
 
