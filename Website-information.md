@@ -28,6 +28,7 @@ The purpose of this document is to have the information needed for the event web
 * Home/landing page with "hero" section with event info
 * Call to action #1: CFP
 * Call to action #2: Prospectus
+* Venue
 * About
 * FAQ
 ​
